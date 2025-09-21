@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Agendamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Agendamento Online</h1>
+
+        <div class="secao" id="secao-agendamento">
+            <h2>Agendar Consulta</h2>
+            <form id="form-agendamento">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+
+                <label for="cpf">CPF:</label>
+                <input type="text" id="cpf" required>
+
+                <label for="especialidade">Especialidade:</label>
+                <select id="especialidade" required>
+                    <option value="Cardiologia">Cardiologia</option>
+                    <option value="Nutricao">Nutrição</option>
+                    <option value="Dermatologia">Dermatologia</option>
+                </select>
+
+                <label for="profissional">Profissional:</label>
+                <select id="profissional" required>
+                    <option value="Dr. Joao">Dr. João</option>
+                    <option value="Dra. Maria">Dra. Maria</option>
+                </select>
+
+                <label for="data">Data Disponível:</label>
+                <input type="date" id="data" required>
+
+                <label for="arquivo">Anexar Pedido Médico:</label>
+                <input type="file" id="arquivo" accept=".pdf,.png,.jpg">
+
+                <button type="submit">Agendar</button>
+            </form>
+            <div id="status-agendamento"></div>
+        </div>
+
+        <div class="secao" id="secao-consulta">
+            <h2>Consultar ou Cancelar</h2>
+            <form id="form-consulta">
+                <label for="cpf-consulta">CPF:</label>
+                <input type="text" id="cpf-consulta" required>
+                <button type="submit">Consultar</button>
+            </form>
+            <div id="resultado-consulta"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
